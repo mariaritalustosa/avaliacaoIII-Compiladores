@@ -1,0 +1,7 @@
+# uma condição falsa, ou seja, nada deve ser executado
+x = 2
+if x > 10
+x = 99
+print "x =", x, "dobro =", x * 2
+print 2 + 3 * 4, (2 + 3) * 4, -2 *3, 10/4
+if x == 2 print "x é igual a 2"
