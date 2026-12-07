@@ -1,0 +1,7 @@
+potencia = pow(2, 3)
+print "Potenciação:", potencia
+
+x = 2
+if x > 10
+    print "error"
+    
